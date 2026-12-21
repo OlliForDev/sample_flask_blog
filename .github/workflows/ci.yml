@@ -33,8 +33,8 @@ jobs:
       - name: Abhängigkeiten installieren
         run: uv sync --locked
 
-      - name: Codequalität mit Ruff prüfen
-        run: uv run ruff check .
+      - name: Pre-commit-Hooks prüfen
+        run: uv run pre-commit run --all-files --show-diff-on-failure
 
       - name: Tests mit Coverage ausführen
         run: uv run pytest --cov=src/blog --cov-report=term-missing --cov-report=xml --cov-report=html
