@@ -27,20 +27,20 @@ Startseiten Template für den Mini-Blog mit Region für Posts
     <title>Mini Blog</title>
     <style>
         body { font-family: sans-serif; padding: 20px; background-color: #f4f7f9; }
-        .post { 
-            border: 1px solid #ddd; 
-            padding: 15px; 
-            margin-bottom: 15px; 
-            border-radius: 8px; 
+        .post {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
             background-color: white;
             box-shadow: 0 2px 4px rgba(0,0,0,0.05);
         }
         .post h3 { color: #333; margin-top: 0; }
-        .top { 
-            display: flex; 
-            justify-content: space-between; 
-            align-items: center; 
-            border-bottom: 2px solid #007bff; 
+        .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #007bff;
             margin-bottom: 20px;
             padding-bottom: 10px;
         }
