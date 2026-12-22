@@ -1,7 +1,7 @@
 [project]
 name = "sample-flask-blog"
 version = "0.1.0"
-description = "Mini-Blog für die CI/CD-Fallstudie"
+description = "Beispiel-Blog für die CI/CD-Fallstudie"
 requires-python = ">=3.11"
 dependencies = ["flask>=3.1", "gunicorn>=26.2.0", "yoyo-migrations>=9.0"]
 [dependency-groups]
